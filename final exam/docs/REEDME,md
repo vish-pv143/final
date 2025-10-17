@@ -1,0 +1,33 @@
+# My  final project website
+
+## Overview
+
+This project includes:
+
+- Part 01 & 04: A semantic HTML homepage (`index.html`) styled with external CSS, optimized for SEO and accessibility.
+- Part 02: A password change form with client-side validation (`form.html`).
+- Part 03: A Google Maps page (`map.html`) with Places API showing top 5 results.
+- Part 05: Deployment instructions.
+
+## Setup
+
+1. Replace `YOUR_API_KEY` in `map.html` with your Google Maps JavaScript API key with Places library enabled.
+2. Host files on any static server or GitHub Pages.
+
+## GitHub Pages Setup
+
+- Push the entire project to your GitHub repository.
+- Enable GitHub Pages from the main branch (root folder).
+- Upload screenshots for each part in `/docs/screens/`.
+
+## Screenshots
+
+- Part 01: Home page (desktop + mobile)
+- Part 02: Form invalid + valid states
+- Part 03: Map with 5 results + cards
+- Part 04: Lighthouse/WAVE report
+- Part 05: Deployed site (URL bar visible)
+
+---
+
+Thank you!

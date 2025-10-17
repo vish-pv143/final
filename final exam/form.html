@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Change Password - My Awesome Website</title>
+  <meta name="description" content="Change your password securely with our form validated for strong password rules." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <nav aria-label="Primary Navigation">
+      <ul>
+        <li><a href="index.html" tabindex="0">Home</a></li>
+        <li><a href="form.html" tabindex="0">Change Password</a></li>
+        <li><a href="map.html" tabindex="0">Find Places</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Change Your Password</h1>
+    <form id="passwordForm" novalidate>
+      <label for="currentPassword">Current Password</label>
+      <input
+        type="password"
+        id="currentPassword"
+        name="currentPassword"
+        required
+        minlength="9"
+        aria-describedby="currentPasswordHelp"
+      />
+      <small id="currentPasswordHelp">Enter your current password.</small>
+
+      <label for="newPassword">New Password</label>
+      <input
+        type="password"
+        id="newPassword"
+        name="newPassword"
+        required
+        pattern="^(?=(?:.*[A-Z]){2})(?=.*[\W_]).{9,}$"
+        aria-describedby="newPasswordHelp"
+      />
+      <small id="newPasswordHelp">
+        Must be at least 9 characters, contain exactly 2 uppercase letters and 1 special symbol.
+      </small>
+
+      <label for="confirmPassword">Confirm New Password</label>
+      <input
+        type="password"
+        id="confirmPassword"
+        name="confirmPassword"
+        required
+        aria-describedby="confirmPasswordHelp"
+      />
+      <small id="confirmPasswordHelp">Must match the new password.</small>
+
+      <button type="submit" id="changeAddressBtn">Change Password</button>
+    </form>
+
+    <p id="message" role="alert" aria-live="polite"></p>
+  </main>
+
+  <script src="js/validation.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Find Top Places - My Awesome Website</title>
+  <meta name="description" content="Search for places and see top 5 results on the map with details and focus." />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    #map {
+      height: 400px;
+      width: 100%;
+      margin-bottom: 1rem;
+    }
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    .card {
+      border: 1px solid #ccc;
+      padding: 1rem;
+      width: calc(20% - 1rem);
+      cursor: pointer;
+      background: #f9f9f9;
+      border-radius: 4px;
+      transition: background 0.3s ease;
+    }
+    .card:hover, .card:focus {
+      background: #d0e7ff;
+      outline: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav aria-label="Primary Navigation">
+      <ul>
+        <li><a href="index.html" tabindex="0">Home</a></li>
+        <li><a href="form.html" tabindex="0">Change Password</a></li>
+        <li><a href="map.html" tabindex="0">Find Places</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Search Places on the Map</h1>
+    <input
+      type="text"
+      id="searchInput"
+      placeholder="Search for places..."
+      aria-label="Search places"
+      autocomplete="off"
+    />
+    <div id="map" role="region" aria-label="Map with search results"></div>
+    <div class="cards" id="results"></div>
+  </main>
+
+  <script src="js/map.js"></script>
+  <script
+    async
+    defer
+    src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDN5HK4U5cJkCGtTrL6CfUhYfIB5xPyiaY&libraries=places&callback=initMap"
+  ></script>
+</body>
+</html>
